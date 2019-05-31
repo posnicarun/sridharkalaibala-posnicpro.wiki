@@ -13,3 +13,4 @@
 * 7.Save Button 
 ஆகியவை உள்ளது.
 ![image](https://user-images.githubusercontent.com/47515648/58699202-86309f80-83ba-11e9-9623-e7b1a870d75a.png)
+* 1.Branch info 
